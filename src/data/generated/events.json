@@ -1,5 +1,29 @@
 [
   {
+    "id": "brief-equilibrium-constrained-recursive-logit-2026",
+    "title": "Equilibrium-Constrained Estimation of Recursive Logit Path Choice Models",
+    "title_vi": "Ước lượng mô hình lựa chọn đường đi Recursive Logit với ràng buộc cân bằng",
+    "date": "2026-12-07",
+    "category": "Scientific Breakthrough",
+    "category_vi": "Đột phá khoa học",
+    "badge": "Transportation Science",
+    "summary": "SLSCM collaborator Minh Hoang Ha co-authors a Transportation Science study that reformulates recursive logit path-choice estimation as a stable, scalable conic optimization problem.",
+    "summary_en": "SLSCM collaborator Minh Hoang Ha co-authors a Transportation Science study that reformulates recursive logit path-choice estimation as a stable, scalable conic optimization problem.",
+    "summary_vi": "Cộng tác viên SLSCM Minh Hoàng Hà đồng tác giả nghiên cứu trên Transportation Science, tái lập bài toán ước lượng lựa chọn đường đi Recursive Logit thành một mô hình tối ưu nón ổn định và có khả năng mở rộng.",
+    "content_en": "SLSCM collaborator Minh Hoang Ha joins Hung Tran and Tien Mai in a new Transportation Science study on recursive logit (RL) path-choice models. RL provides a flexible framework for sequential decision-making in transportation and choice networks, with applications in route-choice analysis, multiple discrete choice, and activity-based travel-demand modeling.\\\n\\\nThe paper addresses a practical limitation of standard estimation: nested fixed-point (NFXP) algorithms can be computationally expensive and numerically unstable. The authors reformulate maximum-likelihood estimation as an optimization problem with equilibrium constraints, treating both structural parameters and value functions as decision variables. They further show that the formulation is equivalent to a conic optimization problem with exponential cones, enabling efficient solution with modern solvers such as MOSEK.\\\n\\\nExperiments on synthetic and real-world datasets report accuracy comparable to traditional methods while improving computational stability and efficiency. The work strengthens SLSCM research at the intersection of transportation choice, mathematical optimization, and scalable decision analytics. Funding support came from the Vingroup Innovation Foundation (VINIF), Grant VINIF.2024.DA072.",
+    "content_vi": "Cộng tác viên SLSCM Minh Hoàng Hà cùng Hung Tran và Tien Mai công bố nghiên cứu mới trên Transportation Science về các mô hình lựa chọn đường đi Recursive Logit (RL). RL cung cấp một khung linh hoạt để mô hình hóa ra quyết định tuần tự trong mạng lưới giao thông và mạng lựa chọn, với các ứng dụng trong phân tích lựa chọn tuyến, lựa chọn rời rạc đa biến và mô hình hóa nhu cầu đi lại dựa trên hoạt động.\\\n\\\nNghiên cứu giải quyết một hạn chế thực tiễn của phương pháp ước lượng truyền thống: các thuật toán điểm bất động lồng nhau (NFXP) có thể tốn nhiều chi phí tính toán và dễ mất ổn định số. Nhóm tác giả tái lập bài toán ước lượng hợp lý cực đại thành bài toán tối ưu có ràng buộc cân bằng, trong đó cả tham số cấu trúc và hàm giá trị đều là biến quyết định. Nhóm cũng chứng minh mô hình tương đương với một bài toán tối ưu nón mũ, cho phép giải hiệu quả bằng các bộ giải hiện đại như MOSEK.\\\n\\\nThí nghiệm trên dữ liệu tổng hợp và dữ liệu thực cho thấy độ chính xác tương đương các phương pháp truyền thống, đồng thời cải thiện đáng kể độ ổn định và hiệu quả tính toán. Công trình mở rộng hướng nghiên cứu SLSCM tại giao điểm của lựa chọn giao thông, tối ưu hóa toán học và phân tích ra quyết định có khả năng mở rộng. Nghiên cứu nhận hỗ trợ từ Quỹ Đổi mới sáng tạo Vingroup (VINIF), mã tài trợ VINIF.2024.DA072.",
+    "link": "https://doi.org/10.1287/trsc.2025.0497",
+    "link_label": "View Publication",
+    "featured": false,
+    "tags": [
+      "Conic Optimization",
+      "Decision Analytics",
+      "Path Choice",
+      "Recursive Logit",
+      "Transportation Science"
+    ]
+  },
+  {
     "id": "brief-trc-pdstsp-lockers-2026",
     "title": "New Paper on Parallel Drone Scheduling TSP with Lockers Accepted in Transportation Research Part C",
     "title_vi": "Chúc Mừng Bài Báo của Nguyễn Minh Anh và Hoa Thị Thu Trang được Chấp Nhận Đăng tại Tạp Chí Q1 Transportation Research Part C",
