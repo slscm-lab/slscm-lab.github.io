@@ -394,6 +394,35 @@
     "badge": null
   },
   {
+    "id": "tran-2026-equilibrium-constrained-transportation",
+    "title": "Equilibrium-Constrained Estimation of Recursive Logit Path Choice Models",
+    "authors": [
+      "Hung Tran",
+      "Tien Mai",
+      "Minh Hoang Ha"
+    ],
+    "venue": "Transportation Science",
+    "year": 2026,
+    "type": "Journal",
+    "doi": "10.1287/trsc.2025.0497",
+    "link": "https://doi.org/10.1287/trsc.2025.0497",
+    "research_pillar": "operational_optimization",
+    "primary_pillar_id": "supply_chain_optimization",
+    "keywords": [
+      "customer-choice",
+      "graph-optimization",
+      "exact-optimization"
+    ],
+    "abstract": "The recursive logit (RL) path choice model provides a flexible framework for modeling sequential decision making in transportation and choice networks, with important applications in route choice analysis, multiple discrete choice problems, and activity-based travel demand modeling. Despite its versatility, estimation of the RL model typically relies on nested fixed-point (NFXP) algorithms that are computationally expensive and prone to numerical instability. We propose a new approach that reformulates the maximum likelihood estimation problem as an optimization problem with equilibrium constraints, where both the structural parameters and the value functions are treated as decision variables. We further show that this formulation can be equivalently transformed into a conic optimization problem with exponential cones, enabling efficient solution using modern conic solvers such as MOSEK. Experiments on synthetic and real-world data sets demonstrate that our convex reformulation achieves accuracy comparable to traditional methods while offering significant improvements in computational stability and efficiency, thereby providing a practical and scalable alternative for RL model estimation. Funding: This work was supported by Quỹ Đổi mới sáng tạo Vingroup (Vingroup Innovation Foundation (VINIF) [Grant VINIF.2024.DA072]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0497 .",
+    "abstract_source": "https://doi.org/10.1287/trsc.2025.0497",
+    "bibtex": "@article{Tran_2026, title={Equilibrium-Constrained Estimation of Recursive Logit Path Choice Models}, ISSN={1526-5447}, url={http://dx.doi.org/10.1287/trsc.2025.0497}, DOI={10.1287/trsc.2025.0497}, journal={Transportation Science}, publisher={Institute for Operations Research and the Management Sciences (INFORMS)}, author={Tran, Hung and Mai, Tien and Ha, Minh Hoang}, year={2026}, month=Dec }",
+    "is_featured": false,
+    "highlighted_authors": [
+      "Minh Hoang Ha"
+    ],
+    "badge": null
+  },
+  {
     "id": "vu-2026-demand-response-erss",
     "title": "Designing effective demand response: A review of behavioral insights, consumer engagement, and operational strategies in energy systems",
     "authors": [
